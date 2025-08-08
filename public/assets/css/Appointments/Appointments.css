@@ -1,0 +1,38 @@
+.appointment-form {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 16px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    direction: rtl;
+  }
+  
+  .appointment-form .form-label {
+    font-weight: 600;
+    color: #333;
+  }
+  
+  .appointment-form .form-control,
+  .appointment-form select,
+  .appointment-form textarea {
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 15px;
+  }
+  
+  .appointment-form button {
+    min-width: 130px;
+    font-weight: bold;
+    border-radius: 10px;
+  }
+  
+  .appointment-form .btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+  }
+  
+  .appointment-form .btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+  }

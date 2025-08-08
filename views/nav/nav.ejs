@@ -1,0 +1,297 @@
+
+<link href="https://fonts.googleapis.com/css?family=Inter:300,400,500,600,700,800" rel="stylesheet" />
+<link
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+rel="stylesheet"
+/>
+<!-- Nucleo Icons -->
+<link href="https://demos.creative-tim.com/soft-ui-dashboard/assets/css/nucleo-icons.css" rel="stylesheet" />
+<link href="https://demos.creative-tim.com/soft-ui-dashboard/assets/css/nucleo-svg.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<!-- Font Awesome Icons -->
+<script src="https://kit.fontawesome.com/42d5adcbca.js" crossorigin="anonymous"></script>
+<!-- CSS Files -->
+<link id="pagestyle" href="../assets/css/soft-ui-dashboard.css?v=1.1.0" rel="stylesheet" />
+<!-- Nepcha Analytics (nepcha.com) -->
+<!-- Nepcha is a easy-to-use web analytics. No cookies and fully compliant with GDPR, CCPA and PECR. -->
+<script defer data-site="YOUR_DOMAIN_HERE" src="https://api.nepcha.com/js/nepcha-analytics.js"></script>
+<aside class="sidenav navbar navbar-vertical navbar-expand-xs border-0 border-radius-xl my-3 fixed-start ms-3 " id="sidenav-main">
+  <div class="sidenav-header">
+    <i class="fas fa-times p-3 cursor-pointer text-secondary opacity-5 position-absolute end-0 top-0 d-none d-xl-none" aria-hidden="true" id="iconSidenav"></i>
+    <a class="navbar-brand m-0" href="\" target="_blank">
+      <img src="../assets/img/SAMA LOGO.png" class="navbar-brand-img h-100" alt="main_logo">
+      <span class="ms-1 font-weight-bold">SAMA CENTER</span>
+    </a>
+  </div>
+  <hr class="horizontal dark mt-0">
+  <div class="collapse navbar-collapse  w-auto " id="sidenav-collapse-main">
+    <ul class="navbar-nav">
+      <a class="nav-link  active" href="\dashboard">
+        <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+        <img src="assets/img/statistics_17652775.png" alt="" width="20" height="20">
+        </div>
+        <span class="nav-link-text ms-1">لوحه التحكم</span>
+      </a>
+    </li>
+      
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="collapse" href="#therapistsSubmenu" role="button" aria-expanded="false" aria-controls="therapistsSubmenu">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <img src="assets/img/doctor_8443013.png" alt="" width="20" height="20">
+          </div>
+          <span class="nav-link-text ms-1">مواعيد المرضى</span>
+        </a>
+        <div class="collapse" id="therapistsSubmenu">
+          <ul class="nav ms-4 ps-3">
+            <!-- Expandable: المواعيد -->
+            <li class="nav-item">
+              <a class="nav-link" data-bs-toggle="collapse" href="#appointmentsSubmenu" aria-expanded="false" aria-controls="appointmentsSubmenu">
+                <img src="assets/img/medical_6236707.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">المواعيد</span>
+              </a>
+              <div class="collapse" id="appointmentsSubmenu">
+                <ul class="nav ms-4 ps-3">
+                  <li class="nav-item">
+                    <a class="nav-link d-flex align-items-center" href="/addAppointments">
+                      <img src="assets/img/outgoing-call_12407099.png" alt="إضافة موعد" width="12" height="12" class="me-2">
+                      <span class="sidenav-normal">إضافة موعد</span>
+                    </a>
+                  </li>
+                  
+                  <li class="nav-item">
+                    <a class="nav-link d-flex align-items-center" href="/showsAppointment">
+                      <img src="assets/img/calendar_1090563.png" alt="" width="12" height="12" class="me-2">
+                      <span class="sidenav-normal" href="#">عرض المواعيد</span>
+                    </a>
+                  </li>
+                
+              </div>
+            </li>
+          </ul>
+        </div>
+      </li>
+      
+      <li class="nav-item">
+        <a class="nav-link d-flex align-items-center" data-bs-toggle="collapse" href="#therapistsSubmenu2" role="button" aria-expanded="false" aria-controls="therapistsSubmenu2">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <img src="assets/img/patient_17279253.png" alt="المرضى" width="20" height="20">
+          </div>
+          <span class="nav-link-text ms-1">المرضى</span>
+        </a>
+      
+        <div class="collapse" id="therapistsSubmenu2">
+          <ul class="nav ms-4 ps-3">
+      
+            <li class="nav-item">
+              <a class="nav-link d-flex align-items-center" href="/showPatient">
+                <img src="assets/img/patient_17279253.png" alt="عرض المرضى" width="16" height="16" class="me-2">
+                <span class="sidenav-normal">عرض المرضى</span>
+              </a>
+            </li>
+      
+            <li class="nav-item">
+              <a class="nav-link d-flex align-items-center" href="/addPatient">
+                <img src="assets/img/man_13193581.png" alt="إضافة مريض" width="16" height="16" class="me-2">
+                <span class="sidenav-normal">إضافة مريض</span>
+              </a>
+            </li>
+      
+            <li class="nav-item">
+              <a class="nav-link d-flex align-items-center" href="/sessions">
+                <img src="assets/img/physical-therapy.png" alt="الجلسات" width="16" height="16" class="me-2">
+                <span class="sidenav-normal">إضافة جلسات وادارتها</span>
+              </a>
+            </li>
+      
+          </ul>
+        </div>
+      </li>
+          
+       
+      
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="collapse" href="#therapistsSubmenu3" role="button" aria-expanded="false" aria-controls="therapistsSubmenu">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <img src="assets/img/documents_4306716.png" alt="" width="20" height="20">
+          </div>
+          <span class="nav-link-text ms-1"> الملفات والمستندات</span>
+        </a>
+        <div class="collapse" id="therapistsSubmenu3">
+          <ul class="nav ms-4 ps-3">
+            <li class="nav-item">
+              <a class="nav-link" href="/patientsFiles">
+                <img src="assets/img/admision-form_2007213.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">ملفات المرضى</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/employesFiles">
+                <img src="assets/img/add-document_16120958.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">ملفات الموظفين</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="collapse" href="#therapistsSubmenu8" role="button" aria-expanded="false" aria-controls="therapistsSubmenu">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <img src="assets/img/attendance.png" alt="" width="20" height="20">
+          </div>
+          <span class="nav-link-text ms-1">الحضور والانصراف</span>
+        </a>
+        <div class="collapse" id="therapistsSubmenu8">
+          <ul class="nav ms-4 ps-3">
+            <li class="nav-item">
+              <a class="nav-link" href="/Attendance">
+                <img src="assets/img/user-check.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">تسجيل الحضور</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </li>
+      <li class="nav-item mt-3">
+        <h6 class="ps-4 ms-2 text-uppercase text-xs font-weight-bolder opacity-6">الفواتير / المدفوعات</h6>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="collapse" href="#therapistsSubmenu4" role="button" aria-expanded="false" aria-controls="therapistsSubmenu">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <img src="assets/img/bill.png" alt="" width="20" height="20">
+          </div>
+          <span class="nav-link-text ms-1">السلف</span>
+        </a>
+        <div class="collapse" id="therapistsSubmenu4">
+          <ul class="nav ms-4 ps-3">
+            <li class="nav-item">
+              <a class="nav-link" href="/Advance">
+                <img src="assets/img/pay.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">اضافه سلفه</span>
+              </a>
+              <a class="nav-link" href="/allAdvance">
+                <img src="assets/img/eye.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">عرض  جميع السلف</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </li>
+     
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="collapse" href="#therapistsSubmenu5" role="button" aria-expanded="false" aria-controls="therapistsSubmenu">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <img src="assets/img/accounting.png" alt="" width="20" height="20">
+          </div>
+          <span class="nav-link-text ms-1">المصروفات</span>
+        </a>
+        <div class="collapse" id="therapistsSubmenu5">
+          <ul class="nav ms-4 ps-3">
+            <li class="nav-item">
+              <a class="nav-link" href="/addExpenses">
+                <img src="assets/img/math.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">اضافه مصروف</span>
+              </a>
+              <a class="nav-link" href="/showsExpenses">
+                <img src="assets/img/expense.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">عرض المصروفات</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="collapse" href="#therapistsSubmenu6" role="button" aria-expanded="false" aria-controls="therapistsSubmenu">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <img src="assets/img/hotline.png" alt="" width="20" height="20">
+          </div>
+          <span class="nav-link-text ms-1">الاستفسارات / الاتصالات</span>
+        </a>
+        <div class="collapse" id="therapistsSubmenu6">
+          <ul class="nav ms-4 ps-3">
+            <li class="nav-item">
+              <!-- <a class="nav-link">
+                <img src="assets/img/inquiry.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">اضافه اتصال</span>
+              </a>
+              <a class="nav-link">
+                <img src="assets/img/contact.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">حذف اتصال</span>
+              </a>
+              <a class="nav-link">
+                <img src="assets/img/contact-information.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">عرض الاتصالات</span>
+              </a> -->
+              <a class="nav-link" href="/messages">
+                <img src="assets/img/chat.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">الرسائل الداخليه</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="collapse" href="#therapistsSubmenu7" role="button" aria-expanded="false" aria-controls="therapistsSubmenu">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <img src="assets/img/daily-report.png" alt="" width="20" height="20">
+          </div>
+          <span class="nav-link-text ms-1"> التقارير</span>
+        </a>
+        <div class="collapse" id="therapistsSubmenu7">
+          <ul class="nav ms-4 ps-3">
+            <li class="nav-item">
+              <a class="nav-link" href="/dailyReport">
+                <img src="assets/img/report.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">التقرير اليومي</span>
+              </a>
+              <a class="nav-link" href="/weekReport">
+                <img src="assets/img/seo-report.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">التقرير الاسبوعي</span>
+              </a>
+              <a class="nav-link" href="/mounthReport">
+                <img src="assets/img/report month.png" alt="" width="12" height="12" class="me-2">
+                <span class="sidenav-normal">التقرير الشهري</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <img src="assets/img/help-desk.png" alt="" width="20" height="20">
+          </div>
+          <span class="nav-link-text ms-1">المساعدة / الدعم</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link  " href="/">
+          <div class="icon icon-shape icon-sm shadow border-radius-md bg-white text-center me-2 d-flex align-items-center justify-content-center">
+            <img src="assets/img/sign-out.png" alt="" width="20" height="20">
+          </div>
+          <span class="nav-link-text ms-1">خروج من الحساب</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <!-- <div class="sidenav-footer mx-3 ">
+    <div class="card card-background shadow-none card-background-mask-secondary" id="sidenavCard">
+      <div class="full-background" style="background-image: url('../assets/img/curved-images/white-curved.jpg')"></div>
+      <div class="card-body text-start p-3 w-100">
+        <div class="icon icon-shape icon-sm bg-white shadow text-center mb-3 d-flex align-items-center justify-content-center border-radius-md">
+          <i class="ni ni-diamond text-dark text-gradient text-lg top-0" aria-hidden="true" id="sidenavCardIcon"></i>
+        </div>
+        <div class="docs-info">
+          <h6 class="text-white up mb-0">Need help?</h6>
+          <p class="text-xs font-weight-bold">Please check our docs</p>
+          <a href="https://www.creative-tim.com/learning-lab/bootstrap/license/soft-ui-dashboard" target="_blank" class="btn btn-white btn-sm w-100 mb-0">Documentation</a>
+        </div>
+      </div>
+    </div>
+    <a class="btn btn-primary mt-3 w-100" href="https://www.creative-tim.com/product/soft-ui-dashboard-pro?ref=sidebarfree">Upgrade to pro</a>
+  </div> -->
+</aside>
+<main class="main-content position-relative max-height-vh-100 h-100 border-radius-lg ">

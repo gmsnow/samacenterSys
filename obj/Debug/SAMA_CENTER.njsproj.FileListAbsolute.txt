@@ -1,0 +1,3 @@
+C:\Users\GMSNOW\source\repos\SAMA_CENTER\obj\Debug\SAMA_CENTER.njsproj.AssemblyReference.cache
+C:\Users\GMSNOW\source\repos\SAMA_CENTER\obj\Debug\SAMA_CENTER.njsproj.CoreCompileInputs.cache
+C:\Users\GMSNOW\source\repos\SAMA_CENTER\bin\Microsoft.NodejsTools.WebRole.dll
